@@ -1893,6 +1893,13 @@ export default function App() {
                 <span>{toast.message}</span>
               </div>
             )}
+
+            <span
+              className="pointer-events-none select-none absolute bottom-3 right-4 z-10 text-base font-semibold tracking-wide text-[#FF7A59] drop-shadow-[0_1px_2px_rgba(0,0,0,0.85)]"
+              style={{ fontFamily: 'var(--font-hand)' }}
+            >
+              made by roy ;)
+            </span>
           </main>
         </div>
       </div>
