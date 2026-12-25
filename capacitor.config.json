@@ -1,0 +1,8 @@
+{
+  "appId": "com.canvasboard.app",
+  "appName": "Canvas Board",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Canvas Board",
+  "description": "A playful creative studio for freehand drawing, organic paint splatters, draggable typography, and a saved local canvas gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
