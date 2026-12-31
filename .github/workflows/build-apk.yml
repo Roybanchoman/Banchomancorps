@@ -21,13 +21,6 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Set up Java 21 (Temurin)
-        uses: actions/setup-java@v4
-        with:
-          distribution: 'temurin'
-          java-version: '21'
-          cache: 'gradle'
-
       - name: Install web dependencies
         run: |
           if [ -f package-lock.json ]; then
@@ -53,6 +46,13 @@ jobs:
             echo "sdk.dir=$ANDROID_HOME" > android/local.properties
           fi
           chmod +x android/gradlew
+
+      - name: Set up Java 21 (Temurin)
+        uses: actions/setup-java@v5
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+          cache: 'gradle'
 
       - name: Build debug APK
         working-directory: android
